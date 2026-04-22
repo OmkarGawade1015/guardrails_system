@@ -1,0 +1,40 @@
+
+target/
+*.class
+
+# Logs
+*.log
+logs/
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Eclipse specific
+.metadata/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+
+# Env files (IMPORTANT)
+.env
+application-local.properties
+
+# Redis dump (if exists)
+dump.rdb
